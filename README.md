@@ -1,29 +1,74 @@
-## Hola, soy Cristian 👋
+<div align="center">
 
-Desarrollador Full Stack en Sucre, Bolivia. Trabajo como freelance desde 2025 creando aplicaciones web de comercio electrónico, SaaS y paneles internos, desde los requisitos hasta la puesta en producción.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Cristian+Jaldin+%F0%9F%91%8B;Desarrollador+Full+Stack+%F0%9F%92%BB;APIs+REST+%2F+GraphQL+%E2%9A%99%EF%B8%8F;Docker+%F0%9F%90%B3+%C2%B7+Laravel+%C2%B7+Next.js" alt="Typing SVG" />
 
-### 🛠️ Stack
+</div>
 
-- **Frontend:** Next.js (App Router), React, Svelte, Tailwind CSS
-- **Backend:** PHP 8+, Laravel, Node.js, Express, NestJS, Python, FastAPI
-- **APIs y autenticación:** REST, GraphQL, JWT
-- **Bases de datos:** PostgreSQL, MySQL, SQLite, MongoDB
-- **Herramientas:** Docker, Git, GitFlow, Scrum, Clean Code, SOLID
-- **Otros:** Flutter, Ollama
+```bash
+$ whoami
+cristian.jaldin
 
-### 🔭 Lo que hago
+$ cat role.txt
+Full Stack Developer · Freelance desde 2025 · Sucre, Bolivia
 
-- Diseño e implemento APIs REST y GraphQL.
-- Optimizo consultas e índices de bases de datos.
-- Configuro entornos de desarrollo y producción con Docker.
-- Desarrollo aplicaciones RAG con FastAPI y Ollama.
+$ ls ~/stack
+backend/  frontend/  databases/  devops/
+```
 
-### 🎓 Formación
+---
 
-- Ingeniería en Ciencias de la Computación, USFX (en curso)
-- Técnico Medio en Electrónica, Colegio Don Bosco (2019)
+## 🧠 Stack
 
-### 📫 Contacto
+<div align="center">
 
-- Email: jaldinpereiracristian@gmail.com
-- Idiomas: Español (nativo), Inglés (A2+, lectura técnica)
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,nestjs,python,fastapi,react,nextjs,svelte,tailwind,flutter,postgres,mysql,sqlite,mongodb,graphql,docker,git&perline=10" alt="Tech stack" />
+
+</div>
+
+<br/>
+
+![PHP](https://img.shields.io/badge/PHP_8+-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+## 🔭 Qué construyo
+
+- 🛒 **E-commerce y SaaS**: de los requisitos a producción, con Laravel y Next.js.
+- 🔌 **APIs**: REST y GraphQL con autenticación JWT.
+- 🗄️ **Datos**: optimización de consultas e índices para reducir tiempos de respuesta.
+- 🐳 **DevOps**: entornos reproducibles con Docker.
+- 🤖 **IA local**: aplicaciones RAG con FastAPI y Ollama.
+
+## 📊 GitHub
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=CristianJaldinPereira&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CristianJaldinPereira&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
+
+## 🎓 Formación
+
+- Ingeniería en Ciencias de la Computación: USFX *(en curso)*
+- Técnico Medio en Electrónica: Colegio Don Bosco *(2019)*
+
+## 🌐 Idiomas
+
+`Español` nativo · `Inglés` A2+ (lectura de documentación técnica)
+
+## 📫 Conecta conmigo
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jaldinpereiracristian@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CristianJaldinPereira)
+
+<div align="center">
+
+<sub>⌨️ Escrito con café y `git commit -m "fix: todo"` · © 2026</sub>
+
+</div>
