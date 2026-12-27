@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Cristian+Jaldin+%F0%9F%91%8B;Desarrollador+Full+Stack+%F0%9F%92%BB" alt="Typing SVG" />
+# Cristian Jaldin Pereira
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack+%F0%9F%92%BB;Laravel+%C2%B7+Next.js+%C2%B7+FastAPI+%F0%9F%9A%80;Sucre%2C+Bolivia+%F0%9F%87%A7%F0%9F%87%B4" alt="Typing SVG" />
+
+**[@CristianJaldinPereira](https://github.com/CristianJaldinPereira)**
+
+---
 
 ## 🧠 Lenguajes
 
