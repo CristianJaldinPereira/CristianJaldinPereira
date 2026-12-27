@@ -8,28 +8,62 @@
 $ whoami
 cristian.jaldin
 
-$ cat lenguajes.txt
-PHP · Python · JavaScript · Dart · Kotlin · SQL · HTML · CSS
+$ cat stack.txt
+Lenguajes: PHP · Python · JavaScript · Dart · Kotlin · SQL · HTML · CSS
+Frontend:  Next.js · React · Svelte · Tailwind CSS
+Backend:   Laravel · Node.js · Express · NestJS · FastAPI
+Datos:     PostgreSQL · MySQL · SQLite · MongoDB
+DevOps:    Docker · Git · GitFlow · Scrum
 ```
 
 ## 🧠 Lenguajes
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,python,js,dart,kotlin,mysql,postgres,html,css&perline=9" alt="Lenguajes" />
+<img src="https://skillicons.dev/icons?i=php,python,js,dart,kotlin,html,css&perline=7" alt="Lenguajes" />
 
 </div>
 
-<br/>
+## 🎨 Frontend
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,svelte,tailwind&perline=4" alt="Frontend" />
+
+</div>
+
+## ⚙️ Backend
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,fastapi&perline=5" alt="Backend" />
+
+</div>
+
+## 🗄️ Bases de datos y APIs
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,graphql&perline=5" alt="Bases de datos" />
+
+</div>
+
+![REST](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+## 🛠️ Herramientas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,git,flutter&perline=5" alt="Herramientas" />
+
+![GitFlow](https://img.shields.io/badge/GitFlow-F05032?style=flat-square&logo=git&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-009CDE?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Clean Code](https://img.shields.io/badge/Clean_Code-2E7D32?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-6A1B9A?style=flat-square)
+
+</div>
 
 ## 📊 Más usados
 
